@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "id": "flutez",
+  "kind": "instrument",
+  "style": "physical-modeling",
+  "family": "Synth",
+  "tags": [
+    "waveguide",
+    "winds",
+    "mpe",
+    "lead",
+    "polyphonic",
+    "lo-fi",
+    "formant"
+  ],
+  "clap": [
+    "instrument",
+    "synthesizer",
+    "stereo"
+  ],
+  "vst3": "Instrument|Synth"
+}

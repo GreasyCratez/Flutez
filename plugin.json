@@ -1,0 +1,19 @@
+{
+  "name": "Flutez",
+  "manufacturer": "GreasyCratez",
+  "author": "GreasyCratez",
+  "version": "0.3.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Fltz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "supportsMPE": true,
+  "file32": "VST/flutez-arm32.so",
+  "file64": "VST/flutez-arm64.so",
+  "description": "Concert flute, alto flute, pan flute, shakuhachi, bansuri, ney and tin whistle from one air-jet waveguide engine. Sister instrument to Saxz: open and stopped bores, meri/kari embouchure tilt, fixed-duct fipple chiff, neighbour-pipe pan bleed, Irish cut/tap/roll, trill and bansuri meend ornaments in key, breath controller, flutter tongue, jazz sing-growl, one to four players, solo, legato or chords, MPE (press is breath, slide is angle), warmth, wah, motion, tape/record lo-fi, echo and room.",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}
